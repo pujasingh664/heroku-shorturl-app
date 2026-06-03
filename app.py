@@ -47,7 +47,7 @@ HOME_HTML = '''
 </style>
 </head>
 <body>
-  # 🔗 ShortURL
+  # 🔗 ShortURL APP STAGING
   <form method="POST" action="/shorten">
     <input type="text" name="long_url" placeholder="Paste your long URL here..." required />
     <button type="submit">Shorten!</button>
